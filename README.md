@@ -1,4 +1,4 @@
-# 🌸 Ferns & Petals Sales Analysis
+# Ferns & Petals Sales Analysis
 
 An end-to-end sales analysis project built on a real-world gifting company dataset using **Microsoft Excel**, **Power Query**, and **Power Pivot** — covering the full data analysis pipeline from raw data to an interactive business dashboard.
 
@@ -6,7 +6,7 @@ An end-to-end sales analysis project built on a real-world gifting company datas
 
 ---
 
-## 📋 Problem Statement
+## Problem Statement
 
 Ferns and Petals (FNP) specialises in delivering gifts for occasions including Diwali, Raksha Bandhan, Holi, Valentine's Day, Birthdays, and Anniversaries. The goal was to analyse their order, product, and customer data to surface actionable insights on sales trends, customer behaviour, and product performance.
 
@@ -24,7 +24,7 @@ Ferns and Petals (FNP) specialises in delivering gifts for occasions including D
 
 ---
 
-## ⚙️ Process & Methodology
+## Process & Methodology
 
 The project followed a structured 6-step data analysis pipeline:
 
@@ -39,7 +39,7 @@ The project followed a structured 6-step data analysis pipeline:
 
 ---
 
-## 📊 Key Findings
+## Key Findings
 
 | Metric | Value |
 |---|---|
@@ -58,7 +58,7 @@ A correlation of **r = 0.003478** between order quantity and delivery days indic
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 📁 Data/
@@ -73,7 +73,7 @@ A correlation of **r = 0.003478** between order quantity and delivery days indic
 
 ---
 
-## 🛠️ Tools Used
+## Tools Used
 
 | Tool | Purpose |
 |---|---|
@@ -83,7 +83,7 @@ A correlation of **r = 0.003478** between order quantity and delivery days indic
 
 ---
 
-## 📌 How to Use
+## How to Use
 
 1. Download the `.xlsx` file
 2. Open in Microsoft Excel (2016 or later recommended)
@@ -93,7 +93,7 @@ A correlation of **r = 0.003478** between order quantity and delivery days indic
 
 ---
 
-## 👤 Author
+## Author
 
 **Rudra Shukla**
 📧 rudrashukla.work@gmail.com
